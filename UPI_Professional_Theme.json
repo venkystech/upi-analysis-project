@@ -1,0 +1,83 @@
+{
+  "name": "UPI Professional Light",
+  "dataColors": [
+    "#1B4F8A",
+    "#FF6B35",
+    "#2E86AB",
+    "#F7931E",
+    "#A23B72",
+    "#C73E1D",
+    "#3B1F2B",
+    "#44BBA4",
+    "#E94F37",
+    "#393E41"
+  ],
+  "background": "#F4F6F9",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#1B4F8A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E0E6ED"}}, "radius": 8}],
+        "dropShadow": [{"show": false}],
+        "title": [{"color": {"solid": {"color": "#1B4F8A"}}, "fontSize": 13, "fontWeight": "bold", "show": true}]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "border": [{"show": true, "color": {"solid": {"color": "#1B4F8A"}}, "radius": 10}],
+        "calloutValue": [{"color": {"solid": {"color": "#1B4F8A"}}, "fontSize": 32, "fontWeight": "bold"}],
+        "label": [{"color": {"solid": {"color": "#FF6B35"}}, "fontSize": 12, "fontWeight": "bold"}]
+      }
+    },
+    "barChart": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "dataPoint": [{"fill": {"solid": {"color": "#1B4F8A"}}}],
+        "categoryAxis": [{"labelColor": {"solid": {"color": "#444444"}}, "gridlineColor": {"solid": {"color": "#E0E6ED"}}, "titleColor": {"solid": {"color": "#1B4F8A"}}}],
+        "valueAxis": [{"labelColor": {"solid": {"color": "#444444"}}, "gridlineColor": {"solid": {"color": "#E0E6ED"}}, "titleColor": {"solid": {"color": "#1B4F8A"}}}],
+        "title": [{"color": {"solid": {"color": "#1B4F8A"}}, "fontSize": 13, "fontWeight": "bold"}]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "dataPoint": [{"fill": {"solid": {"color": "#1B4F8A"}}}],
+        "categoryAxis": [{"labelColor": {"solid": {"color": "#444444"}}, "gridlineColor": {"solid": {"color": "#E0E6ED"}}}],
+        "valueAxis": [{"labelColor": {"solid": {"color": "#444444"}}, "gridlineColor": {"solid": {"color": "#E0E6ED"}}}],
+        "title": [{"color": {"solid": {"color": "#1B4F8A"}}, "fontSize": 13, "fontWeight": "bold"}]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "categoryAxis": [{"labelColor": {"solid": {"color": "#444444"}}, "gridlineColor": {"solid": {"color": "#E0E6ED"}}}],
+        "valueAxis": [{"labelColor": {"solid": {"color": "#444444"}}, "gridlineColor": {"solid": {"color": "#E0E6ED"}}}],
+        "title": [{"color": {"solid": {"color": "#1B4F8A"}}, "fontSize": 13, "fontWeight": "bold"}]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "title": [{"color": {"solid": {"color": "#1B4F8A"}}, "fontSize": 13, "fontWeight": "bold"}],
+        "legend": [{"labelColor": {"solid": {"color": "#444444"}}}]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "border": [{"show": true, "color": {"solid": {"color": "#1B4F8A"}}, "radius": 8}],
+        "data": [{"fontColor": {"solid": {"color": "#1B4F8A"}}, "fontSize": 12}],
+        "header": [{"fontColor": {"solid": {"color": "#FFFFFF"}}, "background": {"solid": {"color": "#1B4F8A"}}, "fontSize": 12, "fontWeight": "bold"}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F4F6F9"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#F4F6F9"}}}]
+      }
+    }
+  }
+}
